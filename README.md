@@ -1,6 +1,6 @@
 # smscodec
 
-Go 语言的短信 (SMS) PDU 编解码库,供 IMS/VoWiFi 与 modem (AT/QMI/MBIM) 两条通路共用。
+Go 语言的短信 (SMS) PDU 编解码库
 
 ## 功能
 
